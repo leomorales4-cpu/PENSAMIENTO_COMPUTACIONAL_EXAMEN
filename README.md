@@ -46,6 +46,8 @@ Cada tecla numérica activa un sonido específico, generando capas auditivas en 
 El sonido base acompaña el estado de creación, funcionando como atmósfera continua.
 
  # Pensamiento computacional del proyecto
+
+ ![diagrama de flujo](imagenes/diagramadeflujo.png)
  
 Este proyecto se estructura a partir de:
 
@@ -87,3 +89,6 @@ eventos de teclado para interacción
 Intención:
 
 este proyecto busca crear un pequeño espacio de esperimentacion y creacion donde el sonido y lo visual, son desconocidos para el usuario. LO que resulta en una experiencia efimera, tanto sonora como visual.
+
+LINK PJ5S - https://editor.p5js.org/murklow/sketches/u7ZzNT4eK 
+
